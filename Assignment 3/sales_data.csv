@@ -1,0 +1,11 @@
+order_id,order_date,product,quantity,price
+1,2025-01-10,Laptop,2,600
+2,2025-01-12,Phone,5,200
+3,2025-01-15,Tablet,1,400
+4,2025-02-01,Headphones,10,50
+5,2025-02-05,Smartwatch,3,300
+6,2025-02-07,Laptop,1,650
+7,2025-02-10,Monitor,4,150
+8,2025-02-15,Keyboard,6,80
+9,2025-02-18,Phone,2,250
+10,2025-02-20,Tablet,5,420
